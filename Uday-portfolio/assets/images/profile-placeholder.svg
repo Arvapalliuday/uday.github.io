@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="profileTitle profileDesc">
+  <title id="profileTitle">Uday Profile Placeholder</title>
+  <desc id="profileDesc">Minimalist developer avatar placeholder with dark background and purple-blue gradient accent</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bgGrad)" />
+  <rect width="400" height="400" fill="url(#glowGrad)" />
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="0" y1="100" x2="400" y2="100" />
+    <line x1="0" y1="200" x2="400" y2="200" />
+    <line x1="0" y1="300" x2="400" y2="300" />
+    <line x1="100" y1="0" x2="100" y2="400" />
+    <line x1="200" y1="0" x2="200" y2="400" />
+    <line x1="300" y1="0" x2="300" y2="400" />
+  </g>
+
+  <!-- Avatar Silhouette -->
+  <circle cx="200" cy="148" r="56" fill="url(#accentGrad)" opacity="0.9" />
+  <path d="M96 348 C96 276, 140 236, 200 236 C260 236, 304 276, 304 348 Z" fill="url(#accentGrad)" opacity="0.85" />
+
+  <!-- Subtle Inner Highlight -->
+  <circle cx="200" cy="148" r="52" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2" />
+
+  <!-- Initials / Label -->
+  <text x="200" y="162" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" letter-spacing="2">U</text>
+  <rect x="115" y="340" width="170" height="28" rx="14" fill="rgba(13, 17, 23, 0.85)" stroke="rgba(139, 92, 246, 0.45)" stroke-width="1" />
+  <text x="200" y="359" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#E5E7EB">REPLACE WITH YOUR PHOTO</text>
+</svg>

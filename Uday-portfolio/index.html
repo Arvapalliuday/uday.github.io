@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- =========================================================
+       META & SEO SETTINGS
+       ========================================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvapalli Uday — Associate Software Engineer &amp; Java Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Arvapalli Uday, B.Tech CSE graduate and Junior Java Full Stack Developer skilled in Java, Spring Boot, React, Hibernate/JPA, REST APIs, MySQL, Python, and Machine Learning." />
+  <meta name="keywords"
+    content="Arvapalli Uday, Associate Software Engineer, Java Full Stack Developer, Spring Boot, React, Hibernate, JPA, MySQL, Python, Machine Learning, Hyderabad" />
+  <meta name="author" content="Arvapalli Uday" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0C0E12" />
+  <link rel="canonical" href="https://arvapalliuday.github.io/" />
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:site_name" content="Arvapalli Uday Portfolio" />
+  <meta property="og:title" content="Arvapalli Uday — Associate Software Engineer & Java Full Stack Developer" />
+  <meta property="og:description"
+    content="Java Full Stack experience at SusMur, selected projects (HRMS, Personal Finance Tracker, Diabetes Prediction), technical skills, education, and contact details." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arvapalliuday.github.io/" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <meta property="og:image:alt" content="Portrait of Arvapalli Uday, Associate Software Engineer" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arvapalli Uday — Associate Software Engineer & Java Full Stack Developer" />
+  <meta name="twitter:description"
+    content="Java Full Stack experience, selected projects, technical skills, and resume of Arvapalli Uday." />
+  <meta name="twitter:image" content="assets/images/profile.jpg" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Arvapalli Uday",
+      "jobTitle": "Associate Software Engineer | Java Full Stack Developer",
+      "email": "mailto:arvapalliuday09@gmail.com",
+      "telephone": "+91-9390263413",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hyderabad",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Khammam Institute of Technology and Sciences College, Khammam"
+      },
+      "sameAs": [
+        "https://github.com/Arvapalliuday",
+        "https://www.linkedin.com/in/arvapalli-uday-465ab125a"
+      ]
+    }
+  </script>
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Prevent theme flash before CSS loads -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('uday-portfolio-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Clean, unified typography: DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=9" />
+</head>
+
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo">
+        Arvapalli Uday<span class="accent-dot">.</span>
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle light or dark theme"
+            title="Switch theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+            </svg>
+          </button>
+
+          <a href="assets/resume/Arvapalli_Uday_Resume.pdf" class="btn btn-outline btn-sm nav-resume-btn resume-trigger"
+            data-resume-url="assets/resume/Arvapalli_Uday_Resume.pdf">
+            Resume
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow hero-reveal" style="--delay: 40ms;">
+            Hyderabad, India &bull; Open to Software Engineer Roles
+          </p>
+
+          <h1 class="hero-title hero-reveal" style="--delay: 120ms;">
+            Arvapalli Uday<span class="accent-dot">.</span>
+          </h1>
+
+          <p class="hero-subtitle hero-reveal" style="--delay: 200ms;">
+            Associate Software Engineer &amp; Java Full Stack Developer
+          </p>
+
+          <p class="hero-description hero-reveal" style="--delay: 280ms;">
+            I'm a B.Tech Computer Science and Engineering graduate with five
+            months of professional startup experience as a Junior Java
+            Developer at SusMur in Hyderabad. I design and build full-stack web
+            applications using Java, Spring Boot, REST APIs, Hibernate/JPA,
+            React, and MySQL&mdash;combining clean relational database modeling
+            and modular backend architecture with hands-on Machine Learning
+            experience and active exploration of Generative AI and LLM
+            workflows.
+          </p>
+
+          <div class="hero-actions hero-reveal" style="--delay: 360ms;">
+            <a href="#projects" class="btn btn-primary btn-arrow">
+              <span>View My Projects</span>
+              <svg class="btn-icon arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              Contact Me
+            </a>
+
+            <a href="assets/resume/Arvapalli_Uday_Resume.pdf" class="btn btn-ghost btn-arrow"
+              download="Arvapalli_Uday_Resume.pdf">
+              <span>Download Resume</span>
+              <svg class="btn-icon arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper hero-reveal" style="--delay: 240ms;">
+          <div class="profile-frame">
+            <img src="assets/images/profile.jpg" alt="Portrait of Arvapalli Uday, Associate Software Engineer"
+              class="profile-image" width="340" height="400" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">About</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p class="about-lead">
+              I'm a Computer Science graduate based in Hyderabad who enjoys
+              understanding how every layer of a web application works
+              together&mdash;from relational schema design and REST API
+              architecture to the responsive interfaces people use every day.
+            </p>
+            <p>
+              During my five months as a Junior Java Developer at SusMur, I
+              contributed directly to a multi-module Human Resource Management
+              System (HRMS) built for handling 100+ employee records and core
+              HR workflows. Working in a fast-paced startup environment meant
+              owning features end to end: designing entity relationships with
+              Hibernate/JPA and MySQL, building validated RESTful APIs in Spring
+              Boot, integrating reusable React and JavaScript components, and
+              resolving bugs across the full software development lifecycle.
+            </p>
+            <p>
+              My engineering fundamentals are rooted in my B.Tech in Computer
+              Science and Engineering (2019&ndash;2023) from Khammam Institute
+              of Technology and Sciences College, alongside my Infosys
+              Springboard certification in Programming Using Java covering Core
+              Java, Advanced Java, OOP, Collections, and JDBC.
+            </p>
+            <p>
+              Beyond enterprise Java web development, I've built Python machine
+              learning workflows including a Random Forest diabetes prediction
+              model that achieved 92% accuracy on the project dataset. Right
+              now, I'm expanding my toolkit into Generative AI&mdash;focusing
+              on LLM API integration, prompt engineering, Retrieval-Augmented
+              Generation (RAG), and AI agent workflows.
+            </p>
+          </div>
+
+          <dl class="about-ledger reveal" style="--delay: 90ms;">
+            <div class="ledger-row">
+              <dt>Recent Role</dt>
+              <dd>Junior Java Developer at SusMur, Hyderabad (5 Months) &mdash; full-stack HRMS delivery</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Core Backend &amp; Frontend</dt>
+              <dd>Java, Spring Boot, Hibernate/JPA, REST APIs, React.js, JavaScript, HTML5, CSS3</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Databases &amp; Tooling</dt>
+              <dd>MySQL, PostgreSQL, Oracle, SQL, PL/SQL, Git, GitHub, Docker, VS Code</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Degree</dt>
+              <dd>B.Tech in Computer Science &amp; Engineering (2019&ndash;2023), KITS Khammam</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Certification</dt>
+              <dd>Programming Using Java &mdash; Infosys Springboard (Core &amp; Advanced Java, OOP, JDBC)</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Currently Exploring</dt>
+              <dd>LLM API Integration, Prompt Engineering, RAG &amp; AI Agent Workflows</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION
+         ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Technical Skills</h2>
+        </header>
+
+        <div class="skills-index">
+          <div class="skill-row reveal" style="--delay: 0ms;">
+            <h3 class="skill-category">Languages</h3>
+            <div class="skill-detail">
+              <p class="skill-items">Java, Python, SQL</p>
+              <p class="skill-note">Object-oriented backend application logic, data-science scripting, and relational querying.</p>
+            </div>
+          </div>
+
+          <div class="skill-row reveal" style="--delay: 60ms;">
+            <h3 class="skill-category">Backend</h3>
+            <div class="skill-detail">
+              <p class="skill-items">
+                Core Java, OOP, Collections, JDBC, Spring Boot, Hibernate / JPA, REST APIs
+              </p>
+              <p class="skill-note">Layered service architecture, CRUD workflows, entity mapping, and API validation.</p>
+            </div>
+          </div>
+
+          <div class="skill-row reveal" style="--delay: 120ms;">
+            <h3 class="skill-category">Frontend</h3>
+            <div class="skill-detail">
+              <p class="skill-items">
+                React.js, JavaScript, HTML5, CSS3
+              </p>
+              <p class="skill-note">Component-driven dashboards, responsive layouts, and REST API integration.</p>
+            </div>
+          </div>
+
+          <div class="skill-row reveal" style="--delay: 180ms;">
+            <h3 class="skill-category">Databases</h3>
+            <div class="skill-detail">
+              <p class="skill-items">
+                MySQL, Oracle, PostgreSQL, SQL, PL/SQL
+              </p>
+              <p class="skill-note">Relational schema design, joins, stored logic, and ORM persistence.</p>
+            </div>
+          </div>
+
+          <div class="skill-row reveal" style="--delay: 240ms;">
+            <h3 class="skill-category">AI &amp; Data</h3>
+            <div class="skill-detail">
+              <p class="skill-items">
+                Machine Learning, NumPy, Pandas, Data Analysis, Generative AI &amp; LLM Fundamentals
+              </p>
+              <p class="skill-note">Dataset preprocessing, feature engineering, Random Forest modeling, and predictive evaluation.</p>
+            </div>
+          </div>
+
+          <div class="skill-row reveal" style="--delay: 300ms;">
+            <h3 class="skill-category">Tools &amp; Exploring</h3>
+            <div class="skill-detail">
+              <p class="skill-items">
+                Git, GitHub, VS Code, Docker, Excel, LLM API Integration, Prompt Engineering, RAG, AI Agents
+              </p>
+              <p class="skill-note">Version control, containerized local environments, spreadsheet analysis, and AI-driven workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE SECTION
+         ========================================================= -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Experience</h2>
+        </header>
+
+        <article class="experience-entry reveal">
+          <div class="experience-meta">
+            <h3 class="experience-company">SusMur</h3>
+            <p class="experience-location">Hyderabad, India</p>
+            <p class="experience-duration">5 Months</p>
+          </div>
+
+          <div class="experience-body">
+            <h4 class="experience-role">Junior Java Developer</h4>
+            <p class="experience-summary">
+              Contributed as a full-stack developer in a fast-paced startup team,
+              building and maintaining an enterprise-grade Human Resource
+              Management System (HRMS) across backend services, relational
+              persistence, and interactive React interfaces.
+            </p>
+            <ul class="experience-bullets">
+              <li>Worked on a web-based Human Resource Management System (HRMS) built with Java, Spring Boot, React,
+                JavaScript, MySQL, Hibernate/JPA, and REST APIs.</li>
+              <li>Wrote RESTful endpoints and CRUD workflows for employee records, authentication, attendance, leave
+                requests, and HR operations.</li>
+              <li>Managed database persistence in MySQL through Hibernate/JPA, handling entity relationships and data
+                access layers.</li>
+              <li>Connected React UI components to Spring Boot APIs, shipping features cleanly across frontend, backend,
+                and database tiers.</li>
+              <li>Supported testing, debugging, issue resolution, and release preparation throughout the software
+                development lifecycle.</li>
+              <li>Collaborated with the startup engineering team using Git and GitHub for version control.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SELECTED PROJECTS
+         ========================================================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Selected Projects</h2>
+        </header>
+
+        <!-- Category Filter Pills -->
+        <div class="project-filters reveal" id="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend</button>
+          <button type="button" class="filter-btn" data-filter="ml">ML &amp; Data</button>
+        </div>
+
+        <!-- Featured Project: HRMS -->
+        <article class="project-featured reveal" data-category="fullstack">
+          <div class="project-media">
+            <img src="assets/images/projects/hrms-preview.jpg"
+              alt="Human Resource Management System dashboard and employee directory preview" width="640" height="360"
+              loading="lazy" />
+          </div>
+
+          <div class="project-content">
+            <span class="project-overline">Featured Full Stack System</span>
+            <h3 class="project-title project-title--lg">
+              Human Resource Management System (HRMS)
+            </h3>
+            <p class="project-description">
+              A multi-module enterprise HRMS built to unify employee management,
+              attendance tracking, shift scheduling, leave approvals, payroll
+              processing, recruitment, performance reviews, helpdesk tickets,
+              expense claims, and operational analytics. Implemented five-tier
+              role-based access control (Super Admin, Organization Admin, HR
+              Admin, Manager, and Employee Self-Service) with module and
+              scope-based permissions, reusable React/TypeScript UI dashboards,
+              a structured PostgreSQL and MySQL relational schema, statutory and
+              payroll calculation logic, and Vite + Docker Compose build
+              infrastructure.
+            </p>
+            <p class="project-stack">
+              Java, Spring Boot, React / TypeScript, Hibernate/JPA, MySQL / PostgreSQL, Docker
+            </p>
+          </div>
+        </article>
+
+        <!-- Secondary Projects -->
+        <div class="projects-trio" id="projects-trio">
+          <!-- Personal Finance Tracker -->
+          <article class="project-item reveal" data-category="backend" style="--delay: 0ms;">
+            <div class="project-media">
+              <img src="assets/images/projects/finance-preview.jpg"
+                alt="Personal Finance Tracker cashflow chart and ledger preview" width="640" height="360"
+                loading="lazy" />
+            </div>
+            <span class="project-overline">Backend &amp; REST APIs</span>
+            <h3 class="project-title">
+              Personal Finance Tracker
+            </h3>
+            <p class="project-description">
+              A Spring Boot backend application built to manage personal income
+              and daily expense records through clean, validated RESTful APIs.
+              Designed relational backend entities, repository interfaces, and
+              service-layer validation flows backed by Hibernate/JPA and MySQL
+              so financial transactions remain consistent, auditable, and easy
+              to query across CRUD operations.
+            </p>
+            <p class="project-stack">
+              Java, Spring Boot, Hibernate/JPA, REST APIs, MySQL
+            </p>
+          </article>
+
+          <!-- Diabetes Prediction -->
+          <article class="project-item reveal" data-category="ml" style="--delay: 90ms;">
+            <div class="project-media">
+              <img src="assets/images/projects/diabetes-preview.jpg"
+                alt="Diabetes Prediction Random Forest model achieving 92% accuracy" width="640" height="360"
+                loading="lazy" />
+            </div>
+            <span class="project-overline">Machine Learning</span>
+            <h3 class="project-title">
+              Diabetes Prediction
+            </h3>
+            <p class="project-description">
+              A healthcare-oriented supervised machine learning project built in
+              Python to predict diabetes risk from clinical attributes.
+              Performed thorough dataset preprocessing, missing-value handling,
+              and feature importance analysis using NumPy and Pandas before
+              training a Random Forest classification model that achieved 92%
+              accuracy on the project dataset.
+            </p>
+            <p class="project-stack">
+              Python, Random Forest, NumPy, Pandas
+            </p>
+          </article>
+
+          <!-- Air Pollution Prediction -->
+          <article class="project-item reveal" data-category="ml" style="--delay: 180ms;">
+            <div class="project-media">
+              <img src="assets/images/projects/air-pollution-preview.jpg"
+                alt="Air Pollution Prediction PM2.5 and ML forecasting dashboard preview" width="640" height="360"
+                loading="lazy" />
+            </div>
+            <span class="project-overline">Data Analysis &amp; ML</span>
+            <h3 class="project-title">
+              Air Pollution Prediction
+            </h3>
+            <p class="project-description">
+              A data-driven environmental analytics project focused on exploring
+              historical air-quality datasets, cleaning pollutant measurements,
+              and engineering input features with NumPy and Pandas to train
+              predictive machine learning models capable of estimating air
+              pollution levels.
+            </p>
+            <p class="project-stack">
+              Python, Machine Learning, NumPy, Pandas
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION & CERTIFICATION SECTION
+         ========================================================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Education &amp; Certification</h2>
+        </header>
+
+        <div class="education-grid">
+          <article class="education-item reveal" style="--delay: 0ms;">
+            <span class="education-period">2019 &ndash; 2023</span>
+            <h3 class="education-degree">
+              Bachelor of Technology (B.Tech) in Computer Science and Engineering
+            </h3>
+            <p class="education-institution">
+              Khammam Institute of Technology and Sciences College, Khammam
+            </p>
+            <p class="education-summary">
+              Completed four-year undergraduate engineering coursework with a
+              strong grounding in Core Java, Object-Oriented Programming (OOP),
+              Data Structures and Algorithms, Relational Database Management
+              Systems (SQL &amp; MySQL), and Software Development Lifecycle
+              (SDLC) practices through academic and full-stack software
+              projects.
+            </p>
+          </article>
+
+          <article class="education-item reveal" style="--delay: 90ms;">
+            <span class="education-period">Certification</span>
+            <h3 class="education-degree">Programming Using Java</h3>
+            <p class="education-institution">Infosys Springboard</p>
+            <p class="education-summary">
+              Completed structured industry-aligned certification covering Core
+              Java syntax and internals, Advanced Java concepts, Object-Oriented
+              Programming design principles, Collections, exception handling,
+              and JDBC relational database connectivity.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Contact</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <p class="contact-lead">
+              I'm currently based in Hyderabad, India, and actively open to
+              full-time opportunities as an Associate Software Engineer, Junior
+              Java Developer, or Java Full Stack Developer.
+            </p>
+            <p class="contact-sublead">
+              Whether you're hiring for a backend or full-stack engineering
+              team, want to discuss my HRMS or Machine Learning work, or simply
+              want to connect, feel free to reach out via email, phone,
+              LinkedIn, or the contact form.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:arvapalliuday09@gmail.com" class="contact-row btn-arrow">
+                  <span class="contact-key">Email</span>
+                  <span class="contact-val">arvapalliuday09@gmail.com</span>
+                  <svg class="btn-icon arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.75" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </li>
+
+              <li>
+                <a href="tel:+919390263413" class="contact-row btn-arrow">
+                  <span class="contact-key">Phone</span>
+                  <span class="contact-val">+91-9390263413</span>
+                  <svg class="btn-icon arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.75" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </li>
+
+              <li>
+                <a href="https://www.linkedin.com/in/arvapalli-uday-465ab125a" target="_blank" rel="noopener noreferrer"
+                  class="contact-row btn-arrow">
+                  <span class="contact-key">LinkedIn</span>
+                  <span class="contact-val">linkedin.com/in/arvapalli-uday-465ab125a</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.75" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </li>
+
+              <li>
+                <a href="https://github.com/Arvapalliuday" target="_blank" rel="noopener noreferrer"
+                  class="contact-row btn-arrow">
+                  <span class="contact-key">GitHub</span>
+                  <span class="contact-val">github.com/Arvapalliuday</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.75" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form: wired for Web3Forms (add your free access_key from https://web3forms.com) -->
+          <form
+            class="contact-form reveal"
+            id="contact-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            style="--delay: 90ms;"
+            novalidate
+          >
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="from_name" value="Arvapalli Uday Portfolio" />
+            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Role, project, or inquiry" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write a brief message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-arrow">
+              <span>Send Message</span>
+              <svg class="btn-icon arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">
+        Arvapalli Uday &middot; Hyderabad, India &middot; &copy; <span id="current-year">2026</span>
+      </p>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#home" class="back-to-top btn-arrow" aria-label="Back to top">
+          <span>Top</span>
+          <svg class="btn-icon arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0l-5 5m5-5l5 5" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIQUID GLASS RESUME POPUP MODAL
+       ========================================================= -->
+  <div class="resume-modal-backdrop" id="resume-modal-backdrop" aria-hidden="true">
+    <div
+      class="resume-modal"
+      id="resume-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="resume-modal-title"
+    >
+      <button
+        type="button"
+        class="resume-modal-close"
+        id="resume-modal-close"
+        aria-label="Close resume popup"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="resume-modal-header">
+        <!-- Small Developer Character Illustration -->
+        <div class="resume-character" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="96" height="96" fill="none">
+            <!-- Soft Desk Glow -->
+            <circle cx="60" cy="62" r="48" fill="rgba(223, 184, 135, 0.1)" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1" />
+            <!-- Shoulders / Black Collared Shirt -->
+            <path d="M26 104 C28 84, 42 76, 60 76 C78 76, 92 84, 94 104 Z" fill="#171B24" stroke="rgba(255,255,255,0.2)" stroke-width="1.2" />
+            <path d="M51 76 L60 88 L69 76" stroke="#DFB887" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Neck & Head -->
+            <rect x="53" y="64" width="14" height="14" rx="5" fill="#D49B72" />
+            <circle cx="60" cy="48" r="18" fill="#DDA67E" />
+            <!-- Hair -->
+            <path d="M42 46 C42 32, 53 26, 63 27 C73 28, 79 35, 78 46 C74 39, 66 36, 56 37 C49 38, 45 41, 42 46 Z" fill="#1B1E26" />
+            <!-- Eyes & Smile -->
+            <circle cx="53.5" cy="49" r="1.8" fill="#1B1E26" />
+            <circle cx="66.5" cy="49" r="1.8" fill="#1B1E26" />
+            <path d="M55 56 Q60 60 65 56" stroke="#7A492E" stroke-width="1.6" stroke-linecap="round" />
+            <!-- Mini Resume Sheet Held Up -->
+            <rect x="74" y="54" width="32" height="42" rx="4" fill="#F2EFE9" stroke="#DFB887" stroke-width="1.5" />
+            <rect x="80" y="62" width="18" height="3" rx="1.5" fill="#DFB887" />
+            <rect x="80" y="69" width="20" height="2" rx="1" fill="#6F6D67" />
+            <rect x="80" y="75" width="16" height="2" rx="1" fill="#9A978F" />
+            <rect x="80" y="81" width="19" height="2" rx="1" fill="#9A978F" />
+            <rect x="80" y="87" width="13" height="2" rx="1" fill="#DFB887" />
+          </svg>
+        </div>
+
+        <div class="resume-modal-intro">
+          <span class="resume-modal-tag">Resume</span>
+          <h3 class="resume-modal-title" id="resume-modal-title">Arvapalli Uday</h3>
+          <p class="resume-modal-subtitle">
+            Associate Software Engineer &bull; Java Full Stack Developer (PDF)
+          </p>
+        </div>
+      </div>
+
+      <div class="resume-modal-actions">
+        <button type="button" class="btn btn-secondary btn-arrow" id="resume-quicklook-btn">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          <span id="resume-quicklook-label">Quick Look</span>
+        </button>
+
+        <a
+          href="assets/resume/Arvapalli_Uday_Resume.pdf"
+          class="btn btn-primary btn-arrow"
+          id="resume-download-btn"
+          download="Arvapalli_Uday_Resume.pdf"
+        >
+          <span>Download</span>
+          <svg class="btn-icon arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Quick Look Embedded Resume Preview (shown when Quick Look is clicked) -->
+      <div class="resume-preview-pane" id="resume-preview-pane" hidden>
+        <iframe
+          id="resume-preview-frame"
+          title="Arvapalli Uday Resume Quick Look"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js?v=9"></script>
+</body>
+
+</html>
